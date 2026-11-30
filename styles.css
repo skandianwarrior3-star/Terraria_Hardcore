@@ -7,7 +7,9 @@ colors
 #C5E99B
 #5d4328*/
 
-body{margin:0px;}
+body{margin:0px;
+background: linear-gradient(to bottom, #755e43, #2a1e12);
+min-height: 800px;}
 
 h1
 {font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -77,5 +79,3 @@ border-radius: 10px;}
 a
 {text-decoration: none;}
 
-#footer_background
-{background: linear-gradient()}
