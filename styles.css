@@ -9,7 +9,9 @@ colors
 
 body{margin:0px;
 background: linear-gradient(to bottom, #755e43, #2a1e12);
-min-height: 1200px;}
+min-height: 1200px;
+background-repeat: no-repeat;
+background-attachment: fixed;}
 
 h1
 {font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
@@ -79,3 +81,44 @@ border-radius: 10px;}
 a
 {text-decoration: none;}
 
+/* index*/
+#index_title
+{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;    
+margin-left: 5%;
+margin-top: 20px;;
+font-size: 40px;
+color: #5465ff ;
+-webkit-text-stroke: 1px #002649;
+margin-bottom: 10px;}
+
+li
+{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin-left: 30px;
+color: #5465ff ;
+}
+
+img
+{width: 50%;
+border: solid 2px #47aa0d;
+border-radius: 5px;}
+
+#index_grid
+{display: grid;
+grid-template-columns: 1fr repeat(2, 3fr) 1fr;
+gap: 20px;
+margin-top: 40px;
+height: 80vh;
+align-items: center;
+margin-bottom: 40px;}
+
+#image_1
+{grid-column: 2/3;}
+
+#image_2
+{grid-column: 3/4;}
+
+#image_3
+{grid-column: 2/3;}
+
+#image_4
+{grid-column: 3/4;}
