@@ -59,24 +59,30 @@ margin-top: 30px;}
 justify-self: center;
 width:80%;
 text-align: center;
+font-size: 30px;
 color:rgb(128, 125, 125);
 border: #606060 solid 3px;
-border-radius: 10px;}
+border-radius: 10px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
 
 .home_buttons:hover
 {background-color: #5d4328;}
 
 #summoner
-{color: #fff310;}
+{color: #fff310;
+-webkit-text-stroke: 1px #002649;}
 
 #warrior
-{color:#ff0000}
+{color:#ff0000;
+-webkit-text-stroke: 1px #002649;}
 
 #mage
-{color:#c83dff}
+{color:#c83dff;
+-webkit-text-stroke: 1px #002649;}
 
 #ranger
-{color: #47aa0d;}
+{color: #47aa0d;
+-webkit-text-stroke: 1px #002649;}
 
 a
 {text-decoration: none;}
@@ -109,7 +115,8 @@ gap: 20px;
 margin-top: 40px;
 height: 80vh;
 align-items: center;
-margin-bottom: 40px;}
+margin-bottom: 40px;
+justify-items: center;}
 
 #image_1
 {grid-column: 2/3;}
@@ -122,3 +129,31 @@ margin-bottom: 40px;}
 
 #image_4
 {grid-column: 3/4;}
+
+.mage_phases
+{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin-left: 30px;
+color:#c83dff;
+-webkit-text-stroke: 1px #5f176d;
+font-size: 30px;}
+
+.ranger_phases
+{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin-left: 30px;
+color:#47aa0d;
+-webkit-text-stroke: 1px #377415;
+font-size: 30px;}
+
+.summoner_phases
+{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin-left: 30px;
+color: #fff310;
+-webkit-text-stroke: 1px #97900a;
+font-size: 30px;}
+
+.warrior_phases
+{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+margin-left: 30px;
+color:#ff0000;
+-webkit-text-stroke: 1px #720000;
+font-size: 30px;}
