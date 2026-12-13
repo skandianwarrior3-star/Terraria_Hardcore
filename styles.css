@@ -68,20 +68,13 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
 .home_buttons:hover
 {background-color: #5d4328;}
 
+#button
+{width:80%;
+grid-column: 1/5;
+justify-self: center;}
+
 #summoner
 {color: #fff310;
--webkit-text-stroke: 1px #002649;}
-
-#warrior
-{color:#ff0000;
--webkit-text-stroke: 1px #002649;}
-
-#mage
-{color:#c83dff;
--webkit-text-stroke: 1px #002649;}
-
-#ranger
-{color: #47aa0d;
 -webkit-text-stroke: 1px #002649;}
 
 a
@@ -130,20 +123,6 @@ justify-items: center;}
 #image_4
 {grid-column: 3/4;}
 
-.mage_phases
-{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-margin-left: 30px;
-color:#c83dff;
--webkit-text-stroke: 1px #5f176d;
-font-size: 30px;}
-
-.ranger_phases
-{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-margin-left: 30px;
-color:#47aa0d;
--webkit-text-stroke: 1px #377415;
-font-size: 30px;}
-
 .summoner_phases
 {font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 margin-left: 30px;
@@ -151,16 +130,9 @@ color: #fff310;
 -webkit-text-stroke: 1px #97900a;
 font-size: 30px;}
 
-.warrior_phases
-{font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-margin-left: 30px;
-color:#ff0000;
--webkit-text-stroke: 1px #720000;
-font-size: 30px;
-margin: 0px;}
-
 p
 {font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-color: #fff5f5;
-margin-left: 30px;
-margin: 0px;}
+color: #5465ff;
+margin: 0px;
+width: 90%;
+justify-self: center;}
